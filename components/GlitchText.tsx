@@ -20,7 +20,6 @@ export default function GlitchText({
   const ref = useRef<HTMLSpanElement>(null);
   const [displayed, setDisplayed] = useState("");
   const [started, setStarted] = useState(false);
-  const [done, setDone] = useState(false);
   const hasRun = useRef(false);
 
   useEffect(() => {
@@ -39,7 +38,6 @@ export default function GlitchText({
               setDisplayed(text.slice(0, i));
               if (i >= text.length) {
                 clearInterval(interval);
-                setTimeout(() => setDone(true), 800);
               }
             }, speed);
           }, delay);
@@ -73,27 +71,7 @@ export default function GlitchText({
         }}
       >
         {started ? displayed : ""}
-        {started && !done && (
-          <span
-            style={{
-              display: "inline-block",
-              width: "0.06em",
-              height: "0.85em",
-              backgroundColor: "currentColor",
-              marginLeft: "2px",
-              verticalAlign: "middle",
-              animation: "tw-blink 0.7s step-end infinite",
-            }}
-          />
-        )}
       </span>
-
-      <style>{`
-        @keyframes tw-blink {
-          0%, 100% { opacity: 1; }
-          50% { opacity: 0; }
-        }
-      `}</style>
     </span>
   );
 }
