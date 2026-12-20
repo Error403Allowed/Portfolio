@@ -33,8 +33,8 @@ export default function HowItWorks() {
             title={e.company.toUpperCase()}
             meta={`${e.role} // ${e.period}`.toUpperCase()}
             description={e.desc}
-            bgColor={i === 1 ? "var(--c-111111)" : "var(--c-0a0a0a)"}
-            borderColor={i === 1 ? "var(--accent)" : "var(--c-2d2d2d)"}
+            bgColor="var(--c-111111)"
+            borderColor="var(--accent)"
           />
         ))}
       </div>
