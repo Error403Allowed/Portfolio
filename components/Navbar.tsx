@@ -69,14 +69,14 @@ export default function Navbar() {
         </a>
 
         {/* ── Desktop nav ── */}
-        <nav className="hidden md:flex items-center gap-[36px]">
+        <nav className="hidden lg:flex items-center gap-[36px]">
           {links.map(({ label, section }) => {
             const isActive = active === section;
             return (
               <button
                 key={label}
                 onClick={() => scrollTo(section)}
-                className="relative font-ibm-mono text-[11px] md:text-[10px] tracking-[1.5px] transition-colors duration-150 bg-transparent border-none cursor-pointer"
+                className="relative font-ibm-mono text-[11px] lg:text-[10px] tracking-[1.5px] transition-colors duration-150 bg-transparent border-none cursor-pointer"
                 style={{ color: isActive ? "var(--accent)" : "var(--c-555555)" }}
                 onMouseEnter={(e) => {
                   if (!isActive) (e.currentTarget as HTMLButtonElement).style.color = "var(--c-f5f5f0)";
@@ -96,10 +96,10 @@ export default function Navbar() {
         </nav>
 
         {/* ── Desktop CTA ── */}
-        <div className="hidden md:flex items-center gap-[14px]">
+        <div className="hidden lg:flex items-center gap-[14px]">
           <ThemeControls />
           <a href="#contact"
-            className="font-ibm-mono text-[11px] md:text-[10px] text-c-555555 tracking-[1.5px] hover:text-c-f5f5f0 transition-colors"
+            className="font-ibm-mono text-[11px] lg:text-[10px] text-c-555555 tracking-[1.5px] hover:text-c-f5f5f0 transition-colors"
           >
             CONTACT
           </a>
@@ -112,7 +112,7 @@ export default function Navbar() {
 
         {/* ── Mobile burger ── */}
         <button
-          className="md:hidden flex flex-col gap-[5px] p-3 -mr-3"
+          className="lg:hidden flex flex-col gap-[5px] p-3 -mr-3"
           onClick={() => setMenuOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -133,7 +133,7 @@ export default function Navbar() {
 
       {/* ── Mobile drawer ── */}
       <div
-        className="md:hidden overflow-hidden transition-all duration-300"
+        className="lg:hidden overflow-hidden transition-all duration-300"
         style={{
           maxHeight:    menuOpen ? "400px" : "0px",
           background:   "rgb(var(--bg-rgb) / 0.97)",
