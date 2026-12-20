@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import SectionHeader from "./SectionHeader";
-import { faqs, profile } from "@/data/portfolio";
+import { faqs } from "@/data/portfolio";
 
 
 export default function FAQ() {
@@ -66,7 +66,7 @@ export default function FAQ() {
         <span className="font-ibm-mono text-[13px] text-c-555555 tracking-[1px]">
           STILL HAVE QUESTIONS?
         </span>
-        <a href={`mailto:${profile.email}`} className="font-ibm-mono text-[13px] font-bold text-accent tracking-[1px] cursor-pointer hover:underline">
+        <a href="#contact" className="inline-block py-2 font-ibm-mono text-[13px] font-bold text-accent tracking-[1px] cursor-pointer hover:underline">
           EMAIL ME &gt;
         </a>
       </div>
