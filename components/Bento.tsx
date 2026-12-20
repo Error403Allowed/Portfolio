@@ -15,7 +15,7 @@ type Item = { title: string; text: string };
 function Tile({ it, n, h }: { it: Item; n: number; h: string }) {
   const s = tiles[n - 1];
   return (
-    <div className={`flex flex-col gap-5 p-8 md:p-[40px] ${h} ${s.bg} w-full md:flex-1`}>
+    <div className={`flex flex-col gap-5 p-8 md:p-[40px] ${h} ${s.bg} w-full md:flex-1 min-w-0`}>
       <span className={`font-ibm-mono text-[11px] font-bold tracking-[2px] ${s.num}`}>[0{n}]</span>
       <h3 className={`font-grotesk text-[24px] md:text-[28px] font-bold tracking-[-1px] leading-[1.1] uppercase ${s.title}`}>{it.title}</h3>
       <p className={`font-ibm-mono text-[12px] tracking-[1px] leading-[1.6] uppercase ${s.text}`}>{it.text}</p>

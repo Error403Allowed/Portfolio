@@ -46,21 +46,21 @@ export default function SystemsPanel() {
       <div key={s.id} className="swap-in flex flex-col gap-6 p-5 md:p-8">
         <p className="font-ibm-mono text-[12px] md:text-[13px] text-c-888888 leading-[1.7] max-w-[820px]">{s.summary}</p>
 
-        <div className="flex flex-col md:flex-row md:items-stretch gap-2 md:gap-0">
+        <div className="flex flex-col lg:flex-row lg:items-stretch gap-2 lg:gap-0">
           {s.nodes.map((n, k) => (
             <Fragment key={n.tag}>
               <NodeBox n={n} on={k === act} />
               {k < s.nodes.length - 1 && (
-                <div className={`flex items-center justify-center md:px-2 font-ibm-mono text-[14px] transition-colors duration-500 ${k === act ? "text-accent" : "text-c-3d3d3d"}`}>
-                  <span className="md:hidden">v</span>
-                  <span className="hidden md:inline">&gt;</span>
+                <div className={`flex items-center justify-center lg:px-2 font-ibm-mono text-[14px] transition-colors duration-500 ${k === act ? "text-accent" : "text-c-3d3d3d"}`}>
+                  <span className="lg:hidden">v</span>
+                  <span className="hidden lg:inline">&gt;</span>
                 </div>
               )}
             </Fragment>
           ))}
         </div>
 
-        <div className="flex flex-col md:flex-row gap-2">
+        <div className="flex flex-col lg:flex-row gap-2">
           {s.extras.map((n) => <NodeBox key={n.tag} n={n} flat />)}
         </div>
 

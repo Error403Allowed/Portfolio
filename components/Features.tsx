@@ -13,7 +13,7 @@ interface FeatureCardProps {
 
 function FeatureCard({ iconColor, title, description, tag, tagColor, bgColor = "var(--c-111111)", borderColor = "var(--c-2d2d2d)" }: FeatureCardProps) {
   return (
-    <div className="flex flex-col gap-5 p-8 md:p-[32px] border w-full md:flex-1 md:min-h-[320px]" style={{ backgroundColor: bgColor, borderColor }}>
+    <div className="flex flex-col gap-5 p-8 md:p-[32px] border w-full md:flex-1 min-w-0 md:min-h-[320px]" style={{ backgroundColor: bgColor, borderColor }}>
       <div className="w-[40px] h-[40px] shrink-0" style={{ backgroundColor: iconColor }} />
       <h3 className="font-grotesk text-[18px] font-bold text-c-f5f5f0 tracking-[1px] leading-[1.2] whitespace-pre-line uppercase">{title}</h3>
       <p className="font-ibm-mono text-[12px] text-c-666666 tracking-[1px] leading-[1.6] uppercase">{description}</p>

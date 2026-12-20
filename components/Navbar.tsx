@@ -112,7 +112,7 @@ export default function Navbar() {
 
         {/* ── Mobile burger ── */}
         <button
-          className="md:hidden flex flex-col gap-[5px] p-2 -mr-2"
+          className="md:hidden flex flex-col gap-[5px] p-3 -mr-3"
           onClick={() => setMenuOpen((v) => !v)}
           aria-label="Toggle menu"
         >

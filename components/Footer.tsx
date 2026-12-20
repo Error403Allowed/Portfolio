@@ -9,9 +9,9 @@ export default function Footer() {
   return (
     <footer className="flex flex-col w-full bg-c-050505">
       {/* Top */}
-      <div className="flex flex-col md:flex-row gap-12 md:gap-[80px] px-6 md:px-[120px] py-12 md:py-[64px]">
+      <div className="flex flex-col lg:flex-row gap-12 lg:gap-[80px] px-6 md:px-12 lg:px-[120px] py-12 md:py-[64px]">
         {/* Brand */}
-        <div className="flex flex-col gap-6 md:w-[280px] md:shrink-0">
+        <div className="flex flex-col gap-6 lg:w-[280px] lg:shrink-0">
           <div className="flex items-center gap-[12px]">
             <div className="w-[32px] h-[32px] bg-accent shrink-0" />
             <span className="font-grotesk text-[16px] font-bold text-accent tracking-[3px]">
@@ -34,7 +34,7 @@ export default function Footer() {
         </div>
 
         {/* Link columns */}
-        <div className="grid grid-cols-3 md:flex md:flex-1 gap-8 md:gap-[80px]">
+        <div className="grid grid-cols-3 lg:flex lg:flex-1 gap-8 lg:gap-[80px]">
           {[
             { heading: "EXPLORE", links: servicesLinks },
             { heading: "DETAILS", links: studioLinks },
@@ -48,7 +48,7 @@ export default function Footer() {
                 <a
                   key={link.label}
                   href={link.href}
-                  className="font-ibm-mono text-[12px] text-c-888888 tracking-[1px] hover:text-c-cccccc transition-colors"
+                  className="inline-block py-2 -my-1 font-ibm-mono text-[12px] text-c-888888 tracking-[1px] hover:text-c-cccccc transition-colors"
                 >
                   {link.label}
                 </a>
@@ -59,7 +59,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom bar */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between w-full px-6 md:px-[120px] py-4 md:h-[56px] border-t border-t-c-1d1d1d gap-3 sm:gap-0">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between w-full px-6 md:px-12 lg:px-[120px] py-4 md:h-[56px] border-t border-t-c-1d1d1d gap-3 sm:gap-0">
         <span className="font-ibm-mono text-[11px] text-c-666666 tracking-[1px]">
           © 2026 SHRRAVAN BALA. ALL RIGHTS RESERVED.
         </span>
