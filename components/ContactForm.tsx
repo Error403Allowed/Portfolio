@@ -3,7 +3,7 @@
 import { FormEvent, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
-const field = "w-full bg-c-0a0a0a border-2 border-c-2d2d2d px-4 py-3 font-ibm-mono text-[13px] text-c-f5f5f0 tracking-[0.5px] placeholder:text-c-555555 focus:outline-none focus:border-accent transition-colors";
+const field = "w-full bg-c-0a0a0a border-2 border-c-2d2d2d px-4 py-3 font-ibm-mono text-[16px] md:text-[13px] text-c-f5f5f0 tracking-[0.5px] placeholder:text-c-555555 focus:outline-none focus:border-accent transition-colors";
 
 export default function ContactForm() {
   const [name, setName] = useState("");
@@ -46,16 +46,16 @@ export default function ContactForm() {
       <span className="font-ibm-mono text-[11px] font-bold text-accent tracking-[3px]">{"// SEND A MESSAGE"}</span>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <label className="flex flex-col gap-2">
-          <span className="font-ibm-mono text-[10px] text-c-888888 tracking-[2px]">NAME</span>
+          <span className="font-ibm-mono text-[11px] md:text-[10px] text-c-888888 tracking-[2px]">NAME</span>
           <input className={field} required maxLength={120} value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" />
         </label>
         <label className="flex flex-col gap-2">
-          <span className="font-ibm-mono text-[10px] text-c-888888 tracking-[2px]">EMAIL</span>
+          <span className="font-ibm-mono text-[11px] md:text-[10px] text-c-888888 tracking-[2px]">EMAIL</span>
           <input className={field} type="email" required maxLength={200} value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" />
         </label>
       </div>
       <label className="flex flex-col gap-2">
-        <span className="font-ibm-mono text-[10px] text-c-888888 tracking-[2px]">MESSAGE</span>
+        <span className="font-ibm-mono text-[11px] md:text-[10px] text-c-888888 tracking-[2px]">MESSAGE</span>
         <textarea className={`${field} resize-y`} required rows={5} maxLength={5000} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Tell me about your idea, project, or opportunity." />
       </label>
       <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" value={company} onChange={(e) => setCompany(e.target.value)} className="hidden" name="company" />

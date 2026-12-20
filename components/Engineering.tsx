@@ -20,7 +20,7 @@ export default function Engineering() {
       <div className="grid grid-cols-1 md:grid-cols-3 w-full gap-[2px]">
         {items.map((it) => (
           <div key={it.title} className="flex flex-col gap-4 p-8 md:p-[32px] bg-c-111111 border border-c-2d2d2d">
-            <span className="font-ibm-mono text-[10px] font-bold tracking-[2px] w-fit" style={{ color: it.color }}>[{it.tag}]</span>
+            <span className="font-ibm-mono text-[11px] md:text-[10px] font-bold tracking-[2px] w-fit" style={{ color: it.color }}>[{it.tag}]</span>
             <h3 className="font-grotesk text-[16px] font-bold text-c-f5f5f0 tracking-[1px] leading-[1.25]">{it.title}</h3>
             <p className="font-ibm-mono text-[12px] text-c-777777 tracking-[0.5px] leading-[1.7]">{it.body}</p>
             {"href" in it && it.href && (

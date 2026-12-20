@@ -107,6 +107,24 @@
 
 html {
   background: var(--c-0a0a0a);
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  overflow-x: clip;
+  max-width: 100%;
+  overscroll-behavior-x: none;
+}
+
+a, button, [role="button"], summary { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+
+img, video, canvas { max-width: 100%; height: auto; }
+
+/* iOS Safari zooms the page when focusing inputs under 16px */
+@media (max-width: 767px) {
+  input, textarea, select { font-size: 16px !important; }
 }
 
 @utility font-grotesk {

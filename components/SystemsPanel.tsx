@@ -6,7 +6,7 @@ import { systems, type Node } from "@/data/systems";
 function NodeBox({ n, flat, on }: { n: Node; flat?: boolean; on?: boolean }) {
   return (
     <div className={`flex flex-col gap-2 p-4 border min-w-0 flex-1 transition-colors duration-500 ${on ? "border-accent bg-c-111111" : `border-c-2d2d2d ${flat ? "bg-c-111111" : "bg-c-0a0a0a"}`}`}>
-      <span className="font-ibm-mono text-[9px] font-bold text-accent tracking-[2px]">{n.tag}</span>
+      <span className="font-ibm-mono text-[11px] md:text-[9px] font-bold text-accent tracking-[2px]">{n.tag}</span>
       <span className="font-grotesk text-[14px] font-bold text-c-f5f5f0 tracking-[0.5px]">{n.title}</span>
       {n.lines.map((l) => (
         <span key={l} className="font-ibm-mono text-[11px] text-c-777777 leading-[1.5]">{l}</span>
@@ -40,7 +40,7 @@ export default function SystemsPanel() {
             {x.name}
           </button>
         ))}
-        <span className="hidden md:flex ml-auto items-center px-5 font-ibm-mono text-[10px] text-c-555555 tracking-[2px]">{s.status}</span>
+        <span className="hidden md:flex ml-auto items-center px-5 font-ibm-mono text-[11px] md:text-[10px] text-c-555555 tracking-[2px]">{s.status}</span>
       </div>
 
       <div key={s.id} className="swap-in flex flex-col gap-6 p-5 md:p-8">
@@ -66,7 +66,7 @@ export default function SystemsPanel() {
 
         <div className="flex flex-wrap gap-[6px]">
           {s.stack.map((t) => (
-            <span key={t} className="font-ibm-mono text-[10px] text-c-888888 tracking-[1px] px-[10px] h-[24px] flex items-center border border-c-2d2d2d">{t}</span>
+            <span key={t} className="font-ibm-mono text-[11px] md:text-[10px] text-c-888888 tracking-[1px] px-[10px] h-[24px] flex items-center border border-c-2d2d2d">{t}</span>
           ))}
         </div>
       </div>

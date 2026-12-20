@@ -30,7 +30,7 @@ export default function Comparison() {
           >
             <span className="font-grotesk text-[14px] font-bold text-c-f5f5f0 tracking-[0.5px]">{s.name}</span>
             <span
-              className="font-ibm-mono text-[10px] font-bold tracking-[2px] px-[10px] h-[24px] flex items-center border w-fit"
+              className="font-ibm-mono text-[11px] md:text-[10px] font-bold tracking-[2px] px-[10px] h-[24px] flex items-center border w-fit"
               style={{ color: colors[s.level], borderColor: colors[s.level] }}
             >
               {s.level}

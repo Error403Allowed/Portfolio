@@ -48,7 +48,7 @@ export default function ThemeControls() {
     localStorage.setItem(HUE_KEY, String(h));
   };
 
-  const btn = "flex items-center justify-center w-[32px] h-[32px] border border-c-2d2d2d text-c-888888 hover:text-accent hover:border-accent transition-colors";
+  const btn = "flex items-center justify-center w-[40px] h-[40px] md:w-[32px] md:h-[32px] border border-c-2d2d2d text-c-888888 hover:text-accent hover:border-accent transition-colors";
   const svg = { width: 15, height: 15, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2 } as const;
 
   return (

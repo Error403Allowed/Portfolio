@@ -76,7 +76,7 @@ export default function Navbar() {
               <button
                 key={label}
                 onClick={() => scrollTo(section)}
-                className="relative font-ibm-mono text-[10px] tracking-[1.5px] transition-colors duration-150 bg-transparent border-none cursor-pointer"
+                className="relative font-ibm-mono text-[11px] md:text-[10px] tracking-[1.5px] transition-colors duration-150 bg-transparent border-none cursor-pointer"
                 style={{ color: isActive ? "var(--accent)" : "var(--c-555555)" }}
                 onMouseEnter={(e) => {
                   if (!isActive) (e.currentTarget as HTMLButtonElement).style.color = "var(--c-f5f5f0)";
@@ -99,7 +99,7 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-[14px]">
           <ThemeControls />
           <a href="#contact"
-            className="font-ibm-mono text-[10px] text-c-555555 tracking-[1.5px] hover:text-c-f5f5f0 transition-colors"
+            className="font-ibm-mono text-[11px] md:text-[10px] text-c-555555 tracking-[1.5px] hover:text-c-f5f5f0 transition-colors"
           >
             CONTACT
           </a>

@@ -80,7 +80,7 @@ export default function AssistantWidget() {
   };
 
   return (
-    <div ref={boxRef} className="fixed bottom-6 right-6 z-[60] flex flex-col items-end gap-[8px]">
+    <div ref={boxRef} className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-[60] flex flex-col items-end gap-[8px]">
       <AnimatePresence>
       {open && (
         <motion.section
@@ -90,13 +90,13 @@ export default function AssistantWidget() {
           exit={{ opacity: 0, scale: 0.92, y: 16 }}
           transition={{ type: "spring", stiffness: 320, damping: 28 }}
           style={{ transformOrigin: "bottom right" }}
-          className="w-[min(92vw,380px)] h-[min(72vh,520px)] flex flex-col bg-c-0f0f0f border-2 border-accent"
+          className="w-[min(calc(100vw-2rem),380px)] h-[min(78dvh,540px)] flex flex-col bg-c-0f0f0f border-2 border-accent"
         >
           <div className="flex items-center gap-3 px-4 h-[56px] border-b border-c-2d2d2d bg-c-111111 shrink-0">
             <div className="w-[10px] h-[10px] bg-accent" />
             <div className="flex flex-col">
               <span className="font-grotesk text-[12px] font-bold text-c-f5f5f0 tracking-[2px]">AI ASSISTANT</span>
-              <span className="font-ibm-mono text-[10px] text-c-666666 tracking-[1px]">ASK ME ANYTHING ABOUT SHRRAVAN</span>
+              <span className="font-ibm-mono text-[11px] md:text-[10px] text-c-666666 tracking-[1px]">ASK ME ANYTHING ABOUT SHRRAVAN</span>
             </div>
           </div>
 
@@ -110,7 +110,7 @@ export default function AssistantWidget() {
           <AnimatePresence initial={false}>
           {showSuggestions && (
             <motion.div key="sugg" exit={{ opacity: 0, height: 0 }} transition={{ duration: 0.2 }} style={{ overflow: "hidden" }} className="px-4 pb-3 shrink-0">
-              <p className="font-ibm-mono text-[10px] text-c-555555 tracking-[2px] mb-2">TRY ASKING</p>
+              <p className="font-ibm-mono text-[11px] md:text-[10px] text-c-555555 tracking-[2px] mb-2">TRY ASKING</p>
               <div className="flex flex-col gap-[6px]">
                 {SUGGESTED.map((s) => (
                   <button key={s} onClick={() => void send(s)} disabled={sending} className="text-left font-ibm-mono text-[11px] px-3 py-2 bg-c-1a1a1a border border-c-2d2d2d text-c-888888 hover:border-accent hover:text-accent transition-colors disabled:opacity-60">

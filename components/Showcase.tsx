@@ -44,9 +44,9 @@ export default function Showcase() {
                 <span className={`font-ibm-mono text-[11px] tracking-[2px] pt-[2px] ${on ? "text-accent" : "text-c-555555"}`}>{pad(i + 1)}</span>
                 <span className="flex flex-col gap-1 min-w-0">
                   <span className={`font-grotesk text-[14px] font-bold tracking-[0.5px] leading-[1.25] ${on ? "text-c-f5f5f0" : "text-c-888888"}`}>{p.title.split(" \u2014 ")[0]}</span>
-                  <span className="font-ibm-mono text-[10px] text-c-555555 tracking-[1px] uppercase truncate">{p.tags.slice(0, 3).join(" / ")}</span>
+                  <span className="font-ibm-mono text-[11px] md:text-[10px] text-c-555555 tracking-[1px] uppercase truncate">{p.tags.slice(0, 3).join(" / ")}</span>
                 </span>
-                {p.recommended && <span className="ml-auto font-ibm-mono text-[9px] font-bold text-accent tracking-[1px] shrink-0">[FEATURED]</span>}
+                {p.recommended && <span className="ml-auto font-ibm-mono text-[11px] md:text-[9px] font-bold text-accent tracking-[1px] shrink-0">[FEATURED]</span>}
               </button>
             );
           })}
@@ -66,7 +66,7 @@ export default function Showcase() {
           <p className="font-ibm-mono text-[12px] md:text-[13px] text-c-888888 tracking-[0.3px] leading-[1.75] max-w-[820px]">{cur.desc}</p>
           <div className="flex flex-wrap gap-[6px]">
             {cur.tags.map((t) => (
-              <span key={t} className="font-ibm-mono text-[10px] text-c-888888 tracking-[1px] px-[10px] h-[24px] flex items-center border border-c-2d2d2d">{t}</span>
+              <span key={t} className="font-ibm-mono text-[11px] md:text-[10px] text-c-888888 tracking-[1px] px-[10px] h-[24px] flex items-center border border-c-2d2d2d">{t}</span>
             ))}
           </div>
           <div className="flex flex-col sm:flex-row gap-[12px]">

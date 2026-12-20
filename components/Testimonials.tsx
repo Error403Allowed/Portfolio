@@ -15,7 +15,7 @@ export default function Testimonials() {
             key={e.title}
             className={`flex flex-col gap-3 p-8 md:p-[32px] bg-c-111111 border ${i < 2 ? "border-accent" : "border-c-2d2d2d"}`}
           >
-            <span className="font-ibm-mono text-[10px] font-bold text-c-555555 tracking-[2px]">[{e.tag}]</span>
+            <span className="font-ibm-mono text-[11px] md:text-[10px] font-bold text-c-555555 tracking-[2px]">[{e.tag}]</span>
             <span className="font-grotesk text-[26px] md:text-[30px] font-bold text-accent tracking-[-0.5px] leading-[1.05]">{e.result}</span>
             <h3 className="font-grotesk text-[14px] font-bold text-c-f5f5f0 tracking-[1px] leading-[1.3] uppercase">{e.title}</h3>
             <span className="font-ibm-mono text-[11px] text-c-888888 tracking-[1px] uppercase">{e.role}</span>

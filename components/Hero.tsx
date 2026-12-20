@@ -12,7 +12,7 @@ export default function Hero() {
       <div aria-hidden className="hero-grid absolute inset-0 -z-10 pointer-events-none" />
       <div className="flex items-center justify-center gap-[8px] h-[32px] px-[12px] md:px-[16px] bg-c-1a1a1a border-2 border-accent">
         <div className="w-[8px] h-[8px] bg-accent shrink-0" />
-        <span className="font-ibm-mono text-[9px] md:text-[11px] font-bold text-accent tracking-[1px] md:tracking-[2px] whitespace-nowrap">
+        <span className="font-ibm-mono text-[10px] md:text-[11px] font-bold text-accent tracking-[1px] md:tracking-[2px] whitespace-nowrap">
           [OPEN] // INTERNSHIPS + COLLABORATIONS
         </span>
       </div>
