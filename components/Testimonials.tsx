@@ -10,10 +10,10 @@ export default function Testimonials() {
         subtitle="COMPETITIONS, AWARDS AND TEAMS. THE SAME HABITS: PRACTISE, COMPETE, ITERATE."
       />
       <div className="grid grid-cols-1 md:grid-cols-3 w-full gap-[2px]">
-        {extracurriculars.map((e, i) => (
+        {extracurriculars.map((e) => (
           <div
             key={e.title}
-            className={`flex flex-col gap-3 p-8 md:p-[32px] bg-c-111111 border ${i < 2 ? "border-accent" : "border-c-2d2d2d"}`}
+            className={`flex flex-col gap-3 p-8 md:p-[32px] bg-c-111111 border border-accent`}
           >
             <span className="font-ibm-mono text-[11px] md:text-[10px] font-bold text-c-555555 tracking-[2px]">[{e.tag}]</span>
             <span className="font-grotesk text-[26px] md:text-[30px] font-bold text-accent tracking-[-0.5px] leading-[1.05]">{e.result}</span>
