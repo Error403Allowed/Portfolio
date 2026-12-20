@@ -20,7 +20,7 @@ function Group({ hidden }: { hidden?: boolean }) {
 export default function Logos() {
   return (
     <section className="flex flex-col items-center w-full bg-c-0f0f0f py-[48px] gap-[32px]">
-      <span className="font-ibm-mono text-[11px] text-c-444444 tracking-[3px]">TECH I WORK WITH</span>
+      <span className="font-ibm-mono text-[11px] text-c-444444 tracking-[3px]">[ TOOLKIT ]</span>
       <div className="marquee">
         <div className="marquee-track">
           <Group />
