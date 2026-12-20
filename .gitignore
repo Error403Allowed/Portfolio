@@ -9,3 +9,7 @@ node_modules/
 .env
 .env.*
 !.env.example
+
+# build artefacts and duplicate lockfile
+tsconfig.tsbuildinfo
+pnpm-lock.yaml
