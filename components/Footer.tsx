@@ -15,7 +15,7 @@ export default function Footer() {
           <div className="flex items-center gap-[12px]">
             <div className="w-[32px] h-[32px] bg-accent shrink-0" />
             <span className="font-grotesk text-[16px] font-bold text-accent tracking-[3px]">
-              SHRRAVAN STUDIOS
+              SHRRAVAN
             </span>
           </div>
           <p className="font-ibm-mono text-[11px] text-c-888888 tracking-[1px] leading-[1.6] max-w-[260px]">
