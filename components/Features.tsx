@@ -53,7 +53,7 @@ export default function Features() {
           {about.prose.map((p) => (
             <p key={p} className="font-ibm-mono text-[12px] md:text-[13px] text-c-888888 tracking-[0.5px] leading-[1.7]">{p}</p>
           ))}
-          <a href={`mailto:${profile.email}`} className="font-ibm-mono text-[12px] text-accent tracking-[1px] hover:underline w-fit">{profile.email.toUpperCase()}</a>
+          <a href="#contact" className="font-ibm-mono text-[12px] text-accent tracking-[1px] hover:underline w-fit">{profile.email.toUpperCase()}</a>
         </div>
       </div>
     </section>

@@ -42,7 +42,7 @@ export default function ContactForm() {
   };
 
   return (
-    <form onSubmit={submit} className="flex flex-col gap-5 w-full max-w-[700px] p-6 md:p-[40px] bg-c-111111 border-2 border-c-2d2d2d text-left">
+    <form id="contact-form" onSubmit={submit} className="scroll-mt-[90px] flex flex-col gap-5 w-full max-w-[700px] p-6 md:p-[40px] bg-c-111111 border-2 border-c-2d2d2d text-left">
       <span className="font-ibm-mono text-[11px] font-bold text-accent tracking-[3px]">{"// SEND A MESSAGE"}</span>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <label className="flex flex-col gap-2">

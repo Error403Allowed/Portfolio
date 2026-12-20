@@ -19,7 +19,7 @@ export default function FinalCTA() {
         <GlitchText text="ALWAYS OPEN TO OPPORTUNITIES AND COLLABORATIONS. REACH OUT." speed={20} delay={450} />
       </p>
       <div className="flex flex-col sm:flex-row items-center gap-4 md:gap-[16px] w-full sm:w-auto">
-        <a href={`mailto:${profile.email}`} className="flex items-center justify-center w-full sm:w-[260px] h-[64px] bg-accent hover:bg-accent-hover transition-colors font-grotesk text-[13px] font-bold text-c-0a0a0a tracking-[2px] btn-primary">EMAIL ME</a>
+        <a href="#contact-form" className="flex items-center justify-center w-full sm:w-[260px] h-[64px] bg-accent hover:bg-accent-hover transition-colors font-grotesk text-[13px] font-bold text-c-0a0a0a tracking-[2px] btn-primary">EMAIL ME</a>
         <a href={profile.github} target="_blank" rel="noreferrer" className="flex items-center justify-center w-full sm:w-[220px] h-[64px] bg-c-0a0a0a border-2 border-c-3d3d3d hover:border-c-888888 transition-colors font-ibm-mono text-[12px] text-c-666666 tracking-[2px] btn-ghost">GITHUB &gt;</a>
       </div>
       <span className="font-ibm-mono text-[12px] text-accent tracking-[1px]">{profile.email.toUpperCase()}</span>
