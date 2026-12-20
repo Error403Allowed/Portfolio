@@ -1,7 +1,8 @@
 const logos = [
   "REACT", "NEXT.JS", "TYPESCRIPT", "PYTHON", "PYTORCH", "TAILWIND", "NODE.JS", "AWS",
   "SQL", "SUPABASE", "VERCEL", "GROQ", "HUGGING FACE", "SCIKIT-LEARN", "PANDAS", "NUMPY",
-  "RAG", "MCP", "GIT", "VS CODE",
+  "RAG", "MCP", "GIT", "VS CODE", "DOCKER", "KUBERNETES", "JUPYTER", "STREAMLIT", "POSTGRESQL",
+  "REST API", "GRAPHQL"
 ];
 
 function Group({ hidden }: { hidden?: boolean }) {
@@ -19,7 +20,7 @@ function Group({ hidden }: { hidden?: boolean }) {
 export default function Logos() {
   return (
     <section className="flex flex-col items-center w-full bg-c-0f0f0f py-[48px] gap-[32px]">
-      <span className="font-ibm-mono text-[11px] text-c-444444 tracking-[3px]">BUILT WITH</span>
+      <span className="font-ibm-mono text-[11px] text-c-444444 tracking-[3px]">TECH I WORK WITH</span>
       <div className="marquee">
         <div className="marquee-track">
           <Group />
