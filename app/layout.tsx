@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Shrravan Bala | Student Developer Portfolio",
+  title: "Shrravan Bala | Portfolio",
   description: "Portfolio of Shrravan Bala, a student developer building fullstack products with practical AI integration.",
   icons: { icon: "/logo.jpeg" },
 };
