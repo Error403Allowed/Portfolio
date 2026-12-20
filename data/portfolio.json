@@ -1,57 +1,84 @@
 {
   "profile": {
     "name": "Shrravan Bala",
-    "tagline": "Creative student developer building immersive products with clean fullstack engineering and practical AI integration.",
-    "heroDescription": "Hi, I’m Shrravan! I’m a student developer building creative, practical projects. I've optimised my workflows to be extremely efficient without cutting any corners, and I’m always open to opportunities and collaborations, so feel free to explore my work and reach out.",
+    "tagline": "Student engineer building AI systems end to end: PyTorch models, retrieval pipelines, and the full-stack products around them.",
+    "heroDescription": "Hi, I'm Shrravan, a student engineer in Sydney. I build AI systems end to end: neural networks in PyTorch, a retrieval-augmented tutor on a live study platform, and the full-stack and cloud work that ships them. I'm open to internships and collaborations.",
     "email": "shrravan.bala@gmail.com",
     "github": "https://github.com/Error403Allowed",
     "linkedin": null,
-    "primaryFocus": "fullstack engineering, UI/UX, practical AI integrations"
+    "primaryFocus": "machine learning, applied AI systems, fullstack engineering, cloud"
   },
-
   "about": {
     "highlights": [
       {
-        "title": "Innovative Ideas",
-        "desc": "Creating unique and practical solutions"
+        "title": "Machine Learning",
+        "desc": "Neural networks built in PyTorch: data pipeline, training, evaluation and inference."
       },
       {
-        "title": "Design",
-        "desc": "Crafting beautiful and functional user interfaces"
+        "title": "AI Systems",
+        "desc": "Retrieval-augmented generation, LLM APIs and tool-calling shipped inside real products."
       },
       {
-        "title": "Applied AI",
-        "desc": "Building useful AI features with LLM APIs"
+        "title": "Fullstack",
+        "desc": "Next.js, TypeScript, PostgreSQL and real-time collaboration with CRDTs."
+      },
+      {
+        "title": "Cloud",
+        "desc": "AWS certified, with hands-on work in containers, platforms and networking."
       }
     ],
     "prose": [
-      "I'm a developer who thrives at the intersection of creativity and technology. With a passion for clean design and efficient code, I build digital products that are both beautiful and functional, including AI-powered experiences.",
-      "My journey spans web development, UI/UX design, and AI integration. I focus on shipping practical features like chat assistants, prompt-driven flows, and model-backed tools that feel intentional for users."
+      "I like the part of AI that sits between the model and the user. That means data pipelines, retrieval, evaluation, latency and the interface people actually touch, not just a prompt in a notebook.",
+      "My two main projects show both ends: Quantus is a GRU classifier I wrote in PyTorch, and Analogix is a live AI study platform where a retrieval-grounded tutor sits alongside flashcards, quizzes and real-time study rooms. I've also had a bug fix merged into PyTorch itself."
     ]
   },
-
   "projects": [
     {
       "title": "Personal Portfolio",
       "desc": "This very site! A glassmorphic, interactive portfolio built with React, Framer Motion, and a custom dynamic theme system.",
-      "tags": ["React", "TypeScript", "Tailwind", "Vite", "Framer Motion", "Vercel", "Groq"],
-      "link": null,
+      "tags": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "Vite",
+        "Framer Motion",
+        "Vercel",
+        "Groq"
+      ],
+      "link": "https://shrravan-portfolio.vercel.app",
       "github": "https://github.com/Error403Allowed/myPortfolio",
       "cover": "/PortfolioCover.png"
     },
     {
       "title": "Analogix — Analogy-based Learning App",
-      "desc": "My biggest project yet! Analogix is a personalized study web app built with React + TypeScript (next.js), as well as Tailwind CSS, that teaches high school students through AI-crafted responses tailored to the users interests with my ai, specifically trained on the ACARA (Australian) curriculum using RAG. Analogix also has quizzes, flashcards, note-taking and ai-generated, fully editable study guides. Students can also have their own profile, where they can track their progress and achievements, and even view their schedule, including their timetable and all of their assessments. This repository is kept private for privacy and scalability reasons, but I am happy to discuss collaboration or opportunities further upon request.",
-      "tags": ["React", "Typescript", "Tailwind", "Next.js", "Groq", "Vercel", "Supabase", "MCPs"],
+      "desc": "A study workspace for Australian secondary students (Years 7-12), live in beta. An AI tutor answers using the student's notes, uploaded resources and ACARA curriculum content through retrieval-augmented generation (RAG), alongside spaced-repetition flashcards, quizzes with feedback on short answers, editable AI-generated study guides, a planner for timetable and assessments, and collaborative study rooms with real-time editing (Yjs). The repository is kept private for privacy and scalability reasons, but I'm happy to discuss collaboration on request.",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "RAG",
+        "Groq",
+        "Vercel AI SDK",
+        "Supabase",
+        "PostgreSQL",
+        "Yjs",
+        "MCPs"
+      ],
       "link": "https://analogix.vercel.app",
-      "github": "https://github.com/Error403Allowed/Analogix",
       "cover": "/AnalogixCover.png",
       "recommended": true
     },
     {
       "title": "Quantus",
-      "desc": "This is a machine learning model that I have built from scratch using pytorch. I have built a neural network that calculates various stock indicators against any stock in the US (which the user can choose by inputting a stock ticker). It is built entirely using python and pytorch and is run in CLI (command-line interface).",
-      "tags": ["Python", "Pytorch", "Machine Learning", "Neural Network", "CLI"],
+      "desc": "A stock-direction classifier I built in PyTorch. A GRU (11 to 32 to 16 to 3, with dropout) is trained on technical indicators (RSI, MACD, EMA 20/50/200, volatility, momentum) pulled from yfinance, and outputs BUY / HOLD / SELL with a confidence score. It has a cached data pipeline, separate dataset and training modules, an interactive CLI, and an optional Groq layer that explains each prediction with three reasons and three risks. A research project, not trading advice.",
+      "tags": [
+        "Python",
+        "PyTorch",
+        "GRU",
+        "scikit-learn",
+        "pandas",
+        "CLI",
+        "Groq"
+      ],
       "link": null,
       "github": "https://github.com/Error403Allowed/Quantus",
       "cover": "/Quantus.png"
@@ -59,13 +86,15 @@
     {
       "title": "PDF BLOB Extractor",
       "desc": "This is a small lightweight utility tool I built in python that can retrieve PDF documents stored in an Oracle Database as BLOB (Binary Large Object) data. The utility is built entirely in python and using some SQL.",
-      "tags": ["Python", "SQL", "Oracle"],
-      "link": "https://debunking-misinformation.vercel.app",
+      "tags": [
+        "Python",
+        "SQL",
+        "Oracle"
+      ],
       "github": "https://github.com/Error403Allowed/PDF-BLOB-Extractor",
       "cover": "/PDF-BLOB.png"
     }
   ],
-
   "experience": [
     {
       "role": "Internship",
@@ -80,67 +109,100 @@
       "desc": "Assisted in platforms and integrations, learnt extensively on cloud, platforms and networking, and contributed to meetings and built programs which are actively used"
     }
   ],
-
   "skillCategories": [
-    { "category": "Languages", "items": ["JavaScript", "TypeScript", "Python"] },
-    { "category": "Frameworks", "items": ["React", "Node.js", "Tailwind CSS"] },
-    { "category": "Tools", "items": ["Git", "VS Code", "Hugging Face", "Groq"] },
-    { "category": "AI", "items": ["Prompt Engineering", "LLM API Integration", "Agentic AI"] },
-    { "category": "Cloud/DevOps", "items": ["AWS", "Supabase", "Vercel"] }
+    {
+      "category": "Languages",
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "Python"
+      ]
+    },
+    {
+      "category": "Frameworks",
+      "items": [
+        "React",
+        "Node.js",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "Git",
+        "VS Code",
+        "Hugging Face",
+        "Groq"
+      ]
+    },
+    {
+      "category": "Machine Learning",
+      "items": [
+        "PyTorch",
+        "scikit-learn",
+        "pandas / NumPy",
+        "GRU / sequence models"
+      ]
+    },
+    {
+      "category": "AI",
+      "items": [
+        "RAG",
+        "Prompt Engineering",
+        "LLM API Integration",
+        "Tool calling / MCP",
+        "Agentic AI"
+      ]
+    },
+    {
+      "category": "Cloud/DevOps",
+      "items": [
+        "AWS",
+        "Supabase",
+        "Vercel"
+      ]
+    }
   ],
-
-  "skillProficiency": [
-    { "name": "React / Next.js", "score": 8 },
-    { "name": "TypeScript", "score": 8 },
-    { "name": "Tailwind CSS", "score": 9 },
-    { "name": "Node.js", "score": 8 },
-    { "name": "UI/UX Design", "score": 9 },
-    { "name": "Python", "score": 8 },
-    { "name": "Docker", "score": 7 },
-    { "name": "Kubernetes", "score": 8 },
-    { "name": "Terraform", "score": 6 },
-    { "name": "AWS", "score": 8 },
-    { "name": "Serverless", "score": 7 }
-  ],
-
   "certifications": [
     {
       "title": "AWS Certified Cloud Practitioner",
       "issuer": "Amazon Web Services",
-      "issued": "2026",
+      "issued": "2025",
       "desc": "This certification shows my fundamental knowledge of AWS cloud concepts, services, and best practices for designing and operating cloud-native solutions.",
       "link": "https://www.credly.com/badges/669b9b4c-22c7-4e0e-b401-5e063fa84848"
     }
   ],
-
   "extracurriculars": [
     {
-      "title": "Australian Informatics Olympiad",
-      "role": "Participant",
-      "desc": "Competed in the Australian Informatics Olympiad, a prestigious programming competition that challenges participants with complex algorithmic problems, fostering problem-solving skills and coding proficiency."
+      "title": "Australian Mathematics Competition",
+      "role": "2025",
+      "result": "TOP 3% IN NSW",
+      "tag": "MATHS",
+      "desc": "Placed in the top 3% of NSW entrants at the 2025 Australian Mathematics Competition."
     },
     {
-      "title": "Chess Tournaments",
-      "role": "Participant and Winner",
-      "desc": "Participated in and won multiple local and regional chess tournaments, demonstrating strategic thinking and competitive excellence."
+      "title": "Model United Nations",
+      "role": "Sydney Boys MUN, 2026",
+      "result": "BEST DELEGATE",
+      "tag": "DEBATE",
+      "desc": "Awarded Best Delegate in the UNESCO committee at Sydney Boys MUN."
     },
     {
-      "title": "Hornsby District Representative Cricket Team",
-      "role": "Player",
-      "desc": "Played cricket for the Hornsby District Representative Cricket Team, contributing to team success and developing teamwork and sportsmanship skills."
+      "title": "Mathematics, Penrith Selective High School",
+      "role": "School recognition",
+      "result": "HIGHLY COMMENDED",
+      "tag": "MATHS",
+      "desc": "Highly commended in Mathematics at Penrith Selective High School."
     }
   ],
-
   "chat": {
     "responseRules": "Answer naturally in 1-2 sentences. Lead with the direct answer, then one helpful detail. Present Shrravan as a capable candidate — be confident and factual, not hyperbolic. If the exact detail isn't in the data, infer a reasonable answer based on his demonstrated skills, projects, experience, and certifications. Never say information is 'not listed'; instead, state what you can and offer a confident inference from the available facts.",
-
     "commonQuestions": {
-      "bestProject": "Suggest Analogix for its AI depth and full-stack complexity, then the Portfolio for its polished interactivity.",
-      "aiExperience": "Mention Analogix's AI-crafted analogies and quizzes, the Applied AI highlight, and the AI skill group (Prompt Engineering, LLM API Integration, Agentic AI).",
+      "bestProject": "Suggest Analogix for its AI depth and full-stack complexity, then Quantus for its machine learning implementation.",
+      "aiExperience": "Mention Analogix's RAG-based AI tutor and LLM integrations, Quantus's PyTorch GRU classifier, and the AI and Machine Learning skill groups.",
       "howToContact": "Provide email shrravan.bala@gmail.com or GitHub at https://github.com/Error403Allowed.",
       "liveDemos": "Check each project's link field. Only link to real URLs, not #."
     },
-
     "fewShotExamples": [
       {
         "user": "What is this portfolio about?",
@@ -148,7 +210,7 @@
       },
       {
         "user": "Do you have AI experience?",
-        "assistant": "Yes — Analogix uses AI-crafted personalized analogies and quizzes, and the resume lists prompt engineering and LLM API integration."
+        "assistant": "Yes. Analogix is a retrieval-augmented AI tutor on a live study platform, and Quantus is a GRU classifier built from scratch in PyTorch."
       },
       {
         "user": "How can I contact Shrravan?",
@@ -163,5 +225,71 @@
         "assistant": "Yes — he played representative cricket for the Hornsby District team and worked customer-facing roles at Subway and as an Assistant Photographer at Weeknd Studios, both of which require strong collaboration and communication."
       }
     ]
-  }
+  },
+  "skillEvidence": [
+    {
+      "name": "PyTorch",
+      "level": "CONTRIBUTOR",
+      "evidence": "Bug fix to AOTAutograd merged into PyTorch (#205069). GRU classifier in Quantus."
+    },
+    {
+      "name": "Python",
+      "level": "SHIPPED",
+      "evidence": "Quantus, plus a PDF extraction tool built for and used by Transport for NSW."
+    },
+    {
+      "name": "TypeScript",
+      "level": "SHIPPED",
+      "evidence": "Analogix in live beta, and this site."
+    },
+    {
+      "name": "React / Next.js",
+      "level": "SHIPPED",
+      "evidence": "Analogix in live beta with active users."
+    },
+    {
+      "name": "Node.js / REST APIs",
+      "level": "SHIPPED",
+      "evidence": "API routes and serverless functions behind Analogix and this site."
+    },
+    {
+      "name": "SQL / Supabase",
+      "level": "SHIPPED",
+      "evidence": "PostgreSQL data layer for Analogix."
+    },
+    {
+      "name": "RAG / LLM integration",
+      "level": "SHIPPED",
+      "evidence": "Retrieval-grounded tutor in Analogix, and the assistant on this site."
+    },
+    {
+      "name": "UI / UX",
+      "level": "SHIPPED",
+      "evidence": "Interface and responsive layouts for Analogix and this site."
+    },
+    {
+      "name": "AWS",
+      "level": "CERTIFIED",
+      "evidence": "Cloud Practitioner certified; discussed cloud architecture during a Transport for NSW internship."
+    },
+    {
+      "name": "Testing",
+      "level": "WORKING",
+      "evidence": "Vitest, Playwright and ESLint in my toolchain."
+    },
+    {
+      "name": "Kubernetes",
+      "level": "LEARNING",
+      "evidence": "Container orchestration, in progress alongside the cloud work."
+    }
+  ],
+  "openSource": [
+    {
+      "title": "PyTorch: AOTAutograd bug fix",
+      "repo": "pytorch/pytorch",
+      "number": 205069,
+      "link": "https://github.com/pytorch/pytorch/pull/205069",
+      "desc": "Fixed a compile-time crash on mutated aliased inputs under no_grad, corrected how synthetic-base metadata and tangents are rebuilt, and added regression tests. Went through maintainer review and PyTorch CI."
+    }
+  ]
 }
